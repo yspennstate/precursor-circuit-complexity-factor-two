@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\begin{semilogyaxis}[width=0.96\linewidth,height=0.74\linewidth,tick label style={font=\small},label style={font=\small},legend style={font=\small,draw=none,fill=none},legend cell align=left,xlabel={size $q$ of the window},ylabel={probability},xmin=1,xmax=9,xtick={2,4,6,8},legend pos=south west]
+\addplot[black,domain=2:8.5,samples=2] {4^(-x)}; \addlegendentry{$4^{-q}$}
+\addplot[only marks,mark=*,mark size=2pt] coordinates {(2,0.0627817) (4,0.00387542) (6,0.000260345) (8,1.71053e-05)}; \addlegendentry{one string}
+\addplot[only marks,mark=square,mark size=3.2pt] coordinates {(4,0.0040575) (8,1.5e-05)}; \addlegendentry{product, 2 layers later}
+\addplot[only marks,mark=x,mark size=4pt] coordinates {(4,0.004105) (8,2.5e-05)}; \addlegendentry{product, 20 layers later}
+\end{semilogyaxis}
+\end{tikzpicture}

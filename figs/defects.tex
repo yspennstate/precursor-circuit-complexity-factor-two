@@ -1,0 +1,9 @@
+\begin{tikzpicture}
+\begin{loglogaxis}[width=0.96\linewidth,height=0.74\linewidth,tick label style={font=\small},label style={font=\small},legend style={font=\small,draw=none,fill=none},legend cell align=left,xlabel={$M$},ylabel={number},xmin=45,xmax=1700,ymin=60,ymax=60000,width=0.93\linewidth,legend columns=2,legend style={font=\footnotesize,at={(0.45,1.03)},anchor=south}]
+\addplot[black,only marks,mark=*,mark size=1.7pt] coordinates {(55,247) (150,547) (245,756) (340,923) (530,1208) (720,1468) (1100,2039) (55,250) (136,459) (253,663) (406,882) (736,1270) (1176,1688)}; \addlegendentry{$b$, chain}
+\addplot[black,only marks,mark=o,mark size=1.9pt] coordinates {(72,204) (172,454) (372,782) (672,1121) (972,1381) (57,176) (253,556) (553,936) (853,1222) (1353,1607)}; \addlegendentry{$b$, pairs}
+\addplot[black,only marks,mark=triangle*,mark size=2.1pt] coordinates {(55,95) (150,102) (245,105) (340,110) (530,117) (720,131) (1100,145) (55,101) (136,101) (253,115) (406,118) (736,132) (1176,148)}; \addlegendentry{$9M-\abs{J_0}$, chain}
+\addplot[black,only marks,mark=triangle,mark size=2.1pt] coordinates {(72,185) (172,223) (372,307) (672,366) (972,415) (57,187) (253,404) (553,445) (853,513) (1353,568)}; \addlegendentry{$9M-\abs{J_0}$, pairs}
+\addplot[black,dashed,domain=50:1500,samples=2] {9*x}; \addlegendentry{$9M$}
+\end{loglogaxis}
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+brick 20 4 1 depth 10 N 95 M 55 D0 400 cl 0.01026 col 0.36763 b 247 lower 19.2 upper 109 ratio 0.349
+brick 20 4 1 depth 20 N 190 M 150 D0 1248 cl 0.00372 col 0.18725 b 547 lower 141.0 upper 299 ratio 0.940
+brick 20 4 1 depth 30 N 285 M 245 D0 2100 cl 0.00293 col 0.12599 b 756 lower 283.9 upper 489 ratio 1.159
+brick 20 4 1 depth 40 N 380 M 340 D0 2950 cl 0.00262 col 0.09483 b 923 lower 435.7 upper 679 ratio 1.281
+brick 20 4 1 depth 60 N 570 M 530 D0 4653 cl 0.00238 col 0.06465 b 1208 lower 750.8 upper 1059 ratio 1.417
+brick 20 4 1 depth 80 N 760 M 720 D0 6349 cl 0.00226 col 0.05098 b 1468 lower 1069.9 upper 1439 ratio 1.486
+brick 20 4 1 depth 120 N 1140 M 1100 D0 9755 cl 0.00215 col 0.04140 b 2039 lower 1699.9 upper 2199 ratio 1.545
+brick 56 4 1 depth 10 N 275 M 55 D0 394 cl 0.01347 col 0.38749 b 250 lower -6.8 upper 109 ratio -0.123
+brick 56 4 1 depth 16 N 440 M 136 D0 1123 cl 0.00824 col 0.15853 b 459 lower 108.8 upper 271 ratio 0.800
+brick 56 4 1 depth 22 N 605 M 253 D0 2162 cl 0.00618 col 0.08760 b 663 lower 294.3 upper 505 ratio 1.163
+brick 56 4 1 depth 28 N 770 M 406 D0 3536 cl 0.00524 col 0.05691 b 882 lower 551.0 upper 811 ratio 1.357
+brick 56 4 1 depth 40 N 1100 M 736 D0 6492 cl 0.00370 col 0.03440 b 1270 lower 1121.7 upper 1471 ratio 1.524
+brick 56 4 1 depth 56 N 1540 M 1176 D0 10436 cl 0.00318 col 0.02286 b 1688 lower 1905.2 upper 2351 ratio 1.620
+pairs 32 4 1 depth 100 N 100 M 72 D0 463 cl 0.03103 col 0.16487 b 204 lower 34.8 upper 143 ratio 0.483
+pairs 32 4 1 depth 200 N 200 M 172 D0 1325 cl 0.00784 col 0.10929 b 454 lower 170.8 upper 343 ratio 0.993
+pairs 32 4 1 depth 400 N 400 M 372 D0 3041 cl 0.00345 col 0.06221 b 782 lower 479.2 upper 743 ratio 1.288
+pairs 32 4 1 depth 700 N 700 M 672 D0 5682 cl 0.00255 col 0.03613 b 1121 lower 990.8 upper 1343 ratio 1.474
+pairs 32 4 1 depth 1000 N 1000 M 972 D0 8333 cl 0.00231 col 0.02495 b 1381 lower 1522.1 upper 1943 ratio 1.566
+pairs 64 4 1 depth 200 N 200 M 57 D0 326 cl 0.17863 col 0.12370 b 176 lower -10.8 upper 113 ratio -0.189
+pairs 64 4 1 depth 400 N 400 M 253 D0 1873 cl 0.03248 col 0.05692 b 556 lower 248.6 upper 505 ratio 0.982
+pairs 64 4 1 depth 700 N 700 M 553 D0 4532 cl 0.00781 col 0.03483 b 936 lower 755.0 upper 1105 ratio 1.365
+pairs 64 4 1 depth 1000 N 1000 M 853 D0 7164 cl 0.00459 col 0.02440 b 1222 lower 1276.3 upper 1705 ratio 1.496
+pairs 64 4 1 depth 1500 N 1500 M 1353 D0 11609 cl 0.00311 col 0.01596 b 1607 lower 2178.6 upper 2705 ratio 1.610
+pairs 64 5 1 depth 1000 N 1000 M 853 D0 7107 cl 0.00141 col 0.02526 b 1165 lower 1276.3 upper 1705 ratio 1.496
+pairs 64 5 1 depth 1500 N 1500 M 1353 D0 11548 cl 0.00088 col 0.01653 b 1530 lower 2182.1 upper 2705 ratio 1.613
+end

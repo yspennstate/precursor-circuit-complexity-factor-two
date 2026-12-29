@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=1cm,y=0.42cm,every node/.style={font=\small},>=Stealth]
+\foreach \y in {1,...,8} \draw (-5.2,\y) -- (5.2,\y);
+\draw[fill=gray!60] (-0.75,3.6) rectangle (0.75,5.4); \node at (0,4.5) {$w$};
+\draw[fill=white] (1.1,0.6) rectangle (4.7,8.4); \node at (2.9,4.5) {$U=h_{K+1}\cdots h_T$};
+\draw[fill=white] (-4.7,0.6) rectangle (-1.1,8.4); \node at (-2.9,4.5) {$U^\dg$};
+\draw[decorate,decoration={brace,mirror,raise=3pt}] (5.2,3.7) -- (5.2,5.3) node[midway,right=6pt] {$B$};
+\node at (0,-0.4) {generic}; \node at (2.9,-0.4) {Clifford}; \node at (-2.9,-0.4) {Clifford};
+\end{tikzpicture}

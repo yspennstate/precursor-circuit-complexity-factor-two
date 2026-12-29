@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\begin{axis}[width=0.96\linewidth,height=0.74\linewidth,tick label style={font=\small},label style={font=\small},legend style={font=\small,draw=none,fill=none},legend cell align=left,xlabel={number of gates $T$},ylabel={number of gates},legend pos=north west,xmin=0,ymin=0]
+\addplot[black,mark=o,mark size=2pt,densely dashed,mark options={solid}] coordinates {(200,113) (400,505) (700,1105) (1000,1705) (1500,2705)}; \addlegendentry{$2M-1$}
+\addplot[black,mark=*,mark size=1.7pt] coordinates {(200,-10.8) (400,248.6) (700,755) (1000,1276.3) (1500,2178.6)}; \addlegendentry{lower bound}
+\addplot[black,mark=triangle*,mark size=2.2pt,dotted,mark options={solid}] coordinates {(200,57) (400,253) (700,553) (1000,853) (1500,1353)}; \addlegendentry{$M$}
+\end{axis}
+\end{tikzpicture}

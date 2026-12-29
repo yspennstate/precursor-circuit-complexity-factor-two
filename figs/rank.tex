@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+\begin{loglogaxis}[width=0.96\linewidth,height=0.74\linewidth,tick label style={font=\small},label style={font=\small},legend style={font=\small,draw=none,fill=none},legend cell align=left,xlabel={$M$},ylabel={rank $D$},xmin=0.9,xmax=300,ymin=5,ymax=4000,legend pos=south east]
+\addplot[black,only marks,mark=triangle*,mark size=1.5pt] coordinates {(1,8) (3,26) (4,35) (6,53) (7,62) (9,80) (10,89) (12,107) (13,116) (15,128) (16,128)}; \addlegendentry{$n=4$}
+\addplot[gray,thin,forget plot,domain=1:250,samples=2] {128};
+\addplot[black,only marks,mark=square*,mark size=1.5pt] coordinates {(1,8) (3,26) (5,44) (7,62) (9,80) (11,98) (13,116) (15,134) (17,152) (19,170) (21,188) (23,206) (25,224) (27,242) (29,260) (31,278) (33,296) (35,314) (37,332) (39,350) (41,368) (43,386) (45,404) (47,422) (49,440) (51,458) (53,476) (55,494) (57,512) (59,512)}; \addlegendentry{$n=5$}
+\addplot[gray,thin,forget plot,domain=1:250,samples=2] {512};
+\addplot[black,only marks,mark=*,mark size=1.5pt] coordinates {(1,8) (8,71) (16,143) (23,206) (31,278) (38,341) (46,413) (53,476) (61,548) (68,611) (76,683) (83,746) (91,818) (98,881) (108,971) (123,1106) (148,1331) (173,1556) (198,1781) (223,2006) (248,2048)}; \addlegendentry{$n=6$}
+\addplot[gray,thin,forget plot,domain=1:250,samples=2] {2048};
+\addplot[black,dashed,domain=1:250,samples=60] {9*x}; \addlegendentry{$9M$}
+\end{loglogaxis}
+\end{tikzpicture}
