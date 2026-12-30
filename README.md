@@ -5,7 +5,8 @@ Yitzchak Shmalo
 The precursor of a one-qubit operator W is V^* W V for a quantum circuit V. If M gates of V lie in the light cone of
 W, it has a circuit with 2M-1 gates. The paper proves that (2-o(1))M gates are necessary for almost every choice of
 the gates, for random pairs of qubits and for brickwork circuits on a chain, up to times exponential in the number of
-qubits.
+qubits. For Haar random gates on random pairs before the scrambling time, the value (2+o(1))M was obtained in earlier
+work, [doi:10.5281/zenodo.25632195](https://doi.org/10.5281/zenodo.25632195).
 
 - `main.pdf`: the paper
 - `main.tex`, `figs/`: source and figures
